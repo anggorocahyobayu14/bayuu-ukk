@@ -7,7 +7,7 @@ include('includes/library.php');
 if(strlen($_SESSION['ulogin'])==0){ 
 	header('location:index.php');
 }else{
-?>
+?>   
 <!DOCTYPE HTML>
 <html lang="en">
 <head>
